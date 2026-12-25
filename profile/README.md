@@ -6,6 +6,8 @@
 
 **Minecraft 肉鸽 × 大世界 MMO 服务器 —— 探索 · 即时爽感 · 可挂机**
 
+> 🚧 **当前阶段：内测开发中** · 白名单准入 · 公测开放时间待定
+
 > 漂在梦海上的屿群，等你拔锚启程。
 
 </div>
@@ -27,6 +29,7 @@
 |---|---|
 | **[planning-description](https://github.com/Dreamisle-Lab/planning-description)** | 策划仓库：源策划正文、落地规划提案（规则裁决 / 赛季设计 / 商业化 / v0 数值锚点）、世界观专项「梦境海域」、技术实现方案 |
 | **[RPG-Plugins-Package](https://github.com/Dreamisle-Lab/RPG-Plugins-Package)** | 自研插件 monorepo：`dreamisle-api` 共享库 + DreamAffixes（词条）/ DreamDungeon（副本调度）/ DreamEvents（世界事件）/ DreamFx（表现层）/ DreamLedger（充值账本），Java 21 · Paper 1.21.4 · Gradle |
+| **[website](https://github.com/Dreamisle-Lab/website)**（私有） | 官网源码：MC 像素风三页站点 + 内测资格申请表单 + Express/SQLite 后端；线上预览见 [dreamisle-site](https://dreamisle-lab.github.io/dreamisle-site/) |
 
 ## 🛠️ 技术路线速览
 
